@@ -1,0 +1,29 @@
+# Arduino
+*.o
+*.a
+*.elf
+*.hex
+*.lst
+*.d
+*.map
+build/
+
+# Python (utility scripts)
+__pycache__/
+*.py[cod]
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large files
+*.pptx
+*.pdf
+*.docx
